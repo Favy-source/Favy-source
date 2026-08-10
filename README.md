@@ -65,12 +65,6 @@ I'm a versatile engineer with **5+ years of experience** across full-stack devel
 **Bachelor of Engineering** - Abia State University *(2019 – 2023)*  
 Field of Study: Information and Communication Technology (ICT)
 
-**Software Engineering - South Korea** *(Exchange/Study Period)*  
-- Sejong University, Seoul, Gyeonggi, South Korea
-- Studied Software Engineering at leading Korean institution
-- Completed coursework at **Knfrmd Web Corp**
-- Advanced technical studies and cross-cultural learning experience
-
 ## 🛠️ Tech Stack
 
 **Languages:** Python • JavaScript • TypeScript • PHP • HTML • CSS • SQL  
